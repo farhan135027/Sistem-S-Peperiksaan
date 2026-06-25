@@ -1,0 +1,105 @@
+body, input {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+header {
+    padding: 8px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 24px;
+    font-weight: normal;
+    margin: 0;
+}
+
+nav {
+    background: black;
+    padding: 8px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 8px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    text-align: center;
+}
+
+main form {
+    display: inline-block;
+    margin: 40px;
+}
+
+main input {
+    border: 1px solid rgba(0, 0, 0, 0.256);
+    box-sizing: border-box;
+    display: block;
+    font-size: 16px;
+    padding: 8px;
+    width: 360px;
+}
+
+main input[type='submit'] {
+    background: black;
+    color: white;
+}
+
+main input[type='submit']:hover {
+    cursor: pointer;
+}
+
+main table {
+    border-collapse: collapse;
+    margin: 20px auto;
+}
+
+main th {
+    background: black;
+    color: white;
+    padding: 8px;
+}
+
+main td {
+    padding: 8px;
+}
+
+main table form {
+    margin: 4px;
+}
+
+main table input {
+    width: 120px;
+}
+
+main select {
+    border: 1px solid rgba(0, 0, 0, 0.256);
+    box-sizing: border-box;
+    display: block;
+    font-size: 16px;
+    padding: 8px;
+    width: 360px;
+}
+
+footer {
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+}
+
+#notifikasi {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 8px auto;
+    text-align: center;
+}

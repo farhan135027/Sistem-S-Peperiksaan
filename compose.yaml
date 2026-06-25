@@ -1,0 +1,13 @@
+services:
+  backend:
+    build: ./backend/
+    depends_on:
+      database:
+        condition: service_healthy
+    ports:
+      - 8000:8000
+    tty: true
+  database:
+    build: ./database/
+    environment:
+      - MYSQL_ROOT_PASSWORD=admin
